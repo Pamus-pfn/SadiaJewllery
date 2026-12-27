@@ -287,6 +287,7 @@ body {
   font-size: 18px;
   line-height: 1.5;
   letter-spacing: 0.1px;
+  text-wrap: balance;
   color: var(--primary-light);
   background: linear-gradient(
     110deg,
@@ -303,6 +304,10 @@ body {
   will-change: background-position;
   transform: translateZ(0);
   animation: goldShimmer 5.5s linear infinite;
+}
+
+.desktop-br {
+  display: inline;
 }
 
 .section-heading h2.cta-shimmer-heading span {
@@ -553,10 +558,10 @@ body {
   appearance: none;
   flex: 0 0 auto;
   padding: 15px 18px;
-  border: 1px solid var(--border);
+  border: 1px solid rgba(212, 175, 82, 0.38);
   border-radius: 9px;
-  background: transparent;
-  color: var(--muted-foreground);
+  background: rgba(255, 255, 255, 0.02);
+  color: var(--foreground);
   font-family: inherit;
   font-size: 13px;
   font-weight: 500;
@@ -618,8 +623,12 @@ body {
   animation: ctaSheen 3.2s ease-in-out infinite;
 }
 
+.continue-button:not(:disabled) {
+  box-shadow: 0 6px 22px rgba(212, 175, 82, 0.28);
+}
+
 .continue-button:disabled {
-  opacity: 0.48;
+  opacity: 0.45;
   cursor: not-allowed;
 }
 
@@ -969,9 +978,14 @@ body {
     letter-spacing: 2px;
   }
 
+  .desktop-br {
+    display: none;
+  }
+
   .section-heading h2.cta-shimmer-heading {
-    font-size: 14px;
-    line-height: 1.48;
+    font-size: 13.5px;
+    line-height: 1.5;
+    max-width: 320px;
   }
 
   .notice {
