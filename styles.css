@@ -111,12 +111,12 @@ body {
 }
 
 .intro h1 {
-  margin: 23px 0;
+  margin: 18px 0;
   font-family: Georgia, "Times New Roman", serif;
   font-weight: 400;
-  font-size: 70px;
-  line-height: 1.07;
-  letter-spacing: -2.6px;
+  font-size: clamp(46px, 5.2vw, 64px);
+  line-height: 1.09;
+  letter-spacing: -1.8px;
   color: var(--foreground);
 }
 
@@ -124,18 +124,14 @@ body {
   color: var(--primary-light);
 }
 
-.intro h1 .hero-dash {
-  color: var(--foreground);
-}
-
 .subtitle.offer-copy {
   margin: 0 auto;
-  max-width: 510px;
+  max-width: 560px;
 }
 
 .offer-question {
   display: block;
-  margin-bottom: 7px;
+  margin-bottom: 8px;
   color: var(--foreground);
   font-size: 14px;
   font-weight: 500;
@@ -146,7 +142,8 @@ body {
   display: block;
   color: var(--muted-foreground);
   font-size: 13px;
-  line-height: 1.8;
+  line-height: 1.72;
+  text-wrap: balance;
 }
 
 .offer-term {
@@ -918,10 +915,6 @@ body {
     line-height: 1.13;
     letter-spacing: -1px;
     margin: 16px 0 14px;
-  }
-
-  .intro h1 .hero-dash {
-    display: none;
   }
 
   .offer-question {
