@@ -189,10 +189,6 @@
     closedCard.hidden = false;
     updateMobileBar();
     lockHistoryNavigation();
-
-    if (fireEvent && ENABLE_DISQUAL_LOCK) {
-      safeFbq('trackCustom', 'QualDisqualified', { reason: reason || 'unknown' });
-    }
   }
 
   function redirectToThanks() {
@@ -292,7 +288,6 @@
       if (!chosen) return;
 
       state.answers['step_' + step] = chosen;
-      safeFbq('trackCustom', 'QualStep' + step + 'Passed', { choice: chosen });
 
       if (step < 5) {
         renderStep(step + 1);
