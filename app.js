@@ -115,9 +115,6 @@
   var formError = document.getElementById('formError');
   var submitBtn = document.getElementById('submitBtn');
   var submitBtnText = document.getElementById('submitBtnText');
-  var mobileActionBar = document.getElementById('mobileActionBar');
-  var mobileActionBtn = document.getElementById('mobileActionBtn');
-  var formSection = document.getElementById('form');
 
   var state = {
     step: 1,
@@ -135,19 +132,8 @@
 
   window.addEventListener('popstate', lockHistoryNavigation);
 
-  // ==================== MOBILE ACTION BAR ====================
-  function updateMobileBar() {
-    var shouldHide = state.status !== 'active' || state.step === 5;
-    if (mobileActionBar) mobileActionBar.hidden = shouldHide;
-    if (pageMain) pageMain.classList.toggle('with-mobile-action', !shouldHide);
-  }
-
-  if (mobileActionBtn && formSection) {
-    mobileActionBtn.addEventListener('click', function (e) {
-      e.preventDefault();
-      formSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
-    });
-  }
+  // ==================== MOBILE ACTION BAR (removed in v11) ====================
+  function updateMobileBar() {}
 
   // ==================== STATE CHECKS ====================
   function getSubmittedTs() {
