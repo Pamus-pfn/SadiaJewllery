@@ -29,7 +29,7 @@
   </script>
   <!-- End Meta Pixel Code -->
 
-  <link rel="stylesheet" href="styles.css?v=11" />
+  <link rel="stylesheet" href="styles.css?v=12" />
 </head>
 <body>
   <noscript><img height="1" width="1" style="display:none"
@@ -37,14 +37,23 @@
   /></noscript>
 
   <main class="landing" id="pageMain">
-    <!-- Hero Section (compact, form visible immediately above the fold) -->
+    <!-- Hero Section (separated in its own crisp offer card) -->
     <section class="intro" aria-label="Asosiy taklif">
-      <h1>Tilla yoki pul <span>tanlov sizdan</span></h1>
-      <p class="subtitle offer-copy">
-        <span class="offer-question">5 mln dan 100 mln so‘mgacha pul kerakmi?</span>
-        <span class="offer-details">Bank kredit bermayaptimi? Garovsiz, kafilsiz, boshlang‘ich to‘lovsiz, <span class="offer-term">12 oygacha nasiya</span>. Bizdan tilla yoki pul oling!</span>
-      </p>
+      <div class="hook-card">
+        <h1>Tilla yoki pul <span>tanlov sizdan</span></h1>
+        <p class="subtitle offer-copy">
+          <span class="offer-question">5 mln dan 100 mln so‘mgacha pul kerakmi?</span>
+          <span class="offer-details">Bank kredit bermayaptimi? Garovsiz, kafilsiz, boshlang‘ich to‘lovsiz, <span class="offer-term">12 oygacha nasiya</span>. Bizdan tilla yoki pul oling!</span>
+        </p>
+      </div>
     </section>
+
+    <!-- Visual separator between Hook and Qualification Form -->
+    <div class="section-divider" aria-hidden="true">
+      <span class="divider-line"></span>
+      <span class="divider-diamond"></span>
+      <span class="divider-line divider-line-right"></span>
+    </div>
 
     <!-- Qualification Form Section -->
     <section class="form-section" id="form" aria-live="polite">
@@ -294,6 +303,6 @@
     </footer>
   </main>
 
-  <script src="app.js?v=11" defer></script>
+  <script src="app.js?v=12" defer></script>
 </body>
 </html>
