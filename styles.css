@@ -56,7 +56,7 @@ body {
 .landing {
   max-width: 900px;
   margin: 0 auto;
-  padding: 0 36px;
+  padding: 0 36px 28px;
 }
 
 /* ==================== HEADER / EMBLEM ==================== */
@@ -287,16 +287,16 @@ body {
 
 .section-heading {
   text-align: center;
-  max-width: 520px;
-  margin: 0 auto;
+  max-width: 560px;
+  margin: 0 auto 10px;
 }
 
 .section-heading h2.cta-shimmer-heading {
   margin: 0 auto;
   font-family: Georgia, "Times New Roman", serif;
   font-weight: 400;
-  font-size: 18px;
-  line-height: 1.5;
+  font-size: 15.5px;
+  line-height: 1.46;
   letter-spacing: 0.1px;
   text-wrap: balance;
   color: var(--primary-light);
@@ -958,7 +958,7 @@ body {
 /* ==================== MOBILE (<= 600px) ==================== */
 @media (max-width: 600px) {
   .landing {
-    padding: 0 20px;
+    padding: 0 20px 24px;
   }
 
   .landing.with-mobile-action {
@@ -1064,10 +1064,14 @@ body {
     display: none;
   }
 
+  .section-heading {
+    margin-bottom: 9px;
+  }
+
   .section-heading h2.cta-shimmer-heading {
-    font-size: 13.5px;
-    line-height: 1.5;
-    max-width: 320px;
+    font-size: 12.5px;
+    line-height: 1.46;
+    max-width: 310px;
   }
 
   .notice {
