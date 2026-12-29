@@ -250,9 +250,10 @@
   }
 
   // ==================== OPTIONS (SELECT + CONTINUE / DISQUALIFY) ====================
+  var isAdvancing = false;
   for (var i = 0; i < optionItems.length; i++) {
     optionItems[i].addEventListener('click', function () {
-      if (state.status !== 'active') return;
+      if (state.status !== 'active' || isAdvancing) return;
 
       var step = Number(this.getAttribute('data-step'));
       var action = this.getAttribute('data-action');
@@ -272,9 +273,17 @@
         }
         this.classList.add('is-selected');
         state.pendingChoice[step] = value;
+        state.answers['step_' + step] = value;
 
-        var contBtn = document.querySelector('[data-continue="' + step + '"]');
-        if (contBtn) contBtn.disabled = false;
+        if (step < 5) {
+          isAdvancing = true;
+          window.setTimeout(function () {
+            isAdvancing = false;
+            if (state.status === 'active') {
+              renderStep(step + 1);
+            }
+          }, 150);
+        }
       }
     });
   }
