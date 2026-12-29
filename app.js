@@ -107,7 +107,6 @@
   var progressSegs = document.querySelectorAll('.progress-seg');
   var optionItems = document.querySelectorAll('.option-item');
   var continueBtns = document.querySelectorAll('[data-continue]');
-  var backBtns = document.querySelectorAll('[data-back]');
   var leadForm = document.getElementById('leadForm');
   var nameInput = document.getElementById('name');
   var phoneInput = document.getElementById('phone');
@@ -300,17 +299,6 @@
 
       if (step < 5) {
         renderStep(step + 1);
-      }
-    });
-  }
-
-  for (var b = 0; b < backBtns.length; b++) {
-    backBtns[b].addEventListener('click', function () {
-      if (state.status !== 'active') return;
-      var step = Number(this.getAttribute('data-back'));
-      if (step > 1) {
-        clearError();
-        renderStep(step - 1);
       }
     });
   }
