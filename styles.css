@@ -87,36 +87,16 @@ body {
 /* ==================== HERO ==================== */
 .intro {
   text-align: center;
-}
-
-.hero-eyebrow {
-  margin: 0;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: 9px;
-  font-size: 10px;
-  font-weight: 600;
-  letter-spacing: 2.8px;
-  color: var(--primary);
-  text-transform: uppercase;
-}
-
-.hero-eyebrow-dot {
-  width: 4px;
-  height: 4px;
-  border-radius: 50%;
-  background: var(--primary);
-  flex-shrink: 0;
+  padding-top: 28px;
 }
 
 .intro h1 {
-  margin: 18px 0;
+  margin: 0 0 14px;
   font-family: Georgia, "Times New Roman", serif;
   font-weight: 400;
-  font-size: clamp(46px, 5.2vw, 64px);
-  line-height: 1.09;
-  letter-spacing: -1.8px;
+  font-size: clamp(42px, 5vw, 58px);
+  line-height: 1.08;
+  letter-spacing: -1.6px;
   color: var(--foreground);
 }
 
@@ -240,8 +220,8 @@ body {
 /* ==================== FORM SECTION ==================== */
 .form-section {
   max-width: 644px;
-  margin: 28px auto 0;
-  scroll-margin-top: 20px;
+  margin: 22px auto 0;
+  scroll-margin-top: 16px;
 }
 
 .eyebrow {
@@ -953,11 +933,15 @@ body {
     gap: 6px;
   }
 
+  .intro {
+    padding-top: 20px;
+  }
+
   .intro h1 {
-    font-size: clamp(29px, 8.2vw, 35px);
+    font-size: clamp(29px, 8.2vw, 34px);
     line-height: 1.1;
     letter-spacing: -0.9px;
-    margin: 10px 0 9px;
+    margin: 0 0 10px;
   }
 
   .offer-question {
@@ -1002,7 +986,7 @@ body {
   }
 
   .form-section {
-    margin-top: 18px;
+    margin-top: 16px;
   }
 
   .eyebrow {
