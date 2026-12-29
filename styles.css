@@ -18,8 +18,8 @@
   --primary-light: oklch(87.2% .113 90);
   --primary-foreground: #171612;
   --primary-foreground: oklch(19% .013 85);
-  --muted-foreground: #928e86;
-  --muted-foreground: oklch(64% .012 85);
+  --muted-foreground: #b5afa3;
+  --muted-foreground: oklch(75% .012 85);
   --border: rgba(212, 175, 82, 0.23);
   --border: oklch(76.6% .137 90 / .23);
   --accent: rgba(212, 175, 82, 0.09);
@@ -137,8 +137,8 @@ body {
   width: 6px;
   height: 6px;
   transform: rotate(45deg);
-  background: var(--primary-light);
-  box-shadow: 0 0 10px rgba(238, 214, 138, 0.65);
+  background: var(--primary);
+  box-shadow: 0 0 6px rgba(212, 175, 82, 0.35);
   flex-shrink: 0;
 }
 
@@ -300,21 +300,6 @@ body {
   letter-spacing: 0.1px;
   text-wrap: balance;
   color: var(--primary-light);
-  background: linear-gradient(
-    110deg,
-    #d4af52 0%,
-    #f2dd9b 30%,
-    #fff4cc 50%,
-    #d4af52 72%,
-    #eed68a 100%
-  );
-  background-size: 220% auto;
-  -webkit-background-clip: text;
-  background-clip: text;
-  -webkit-text-fill-color: transparent;
-  will-change: background-position;
-  transform: translateZ(0);
-  animation: goldShimmer 5.5s linear infinite;
 }
 
 .desktop-br {
@@ -323,6 +308,7 @@ body {
 
 .section-heading h2.cta-shimmer-heading span {
   font-weight: 400;
+  color: var(--foreground);
 }
 
 @keyframes goldShimmer {
@@ -360,14 +346,14 @@ body {
   }
 }
 
-/* Notice box */
+/* Notice box (calm hierarchy so user's eyes go straight to options) */
 .notice {
   margin: 0 0 12px;
   padding: 11px 16px;
-  border: 1px solid var(--border);
+  border: 1px solid rgba(212, 175, 82, 0.2);
   border-radius: 9px;
-  background: var(--accent);
-  color: var(--primary-light);
+  background: rgba(255, 255, 255, 0.025);
+  color: #ddd6c5;
   display: flex;
   align-items: center;
   gap: 13px;
@@ -380,12 +366,13 @@ body {
 
 .notice p {
   margin: 0;
-  font-size: 11px;
-  line-height: 1.5;
+  font-size: 11.5px;
+  line-height: 1.48;
 }
 
 .notice strong {
-  font-weight: 700;
+  color: var(--primary-light);
+  font-weight: 600;
 }
 
 /* ==================== FORM CARD ==================== */
