@@ -87,7 +87,59 @@ body {
 /* ==================== HERO ==================== */
 .intro {
   text-align: center;
-  padding-top: 20px;
+  max-width: 644px;
+  margin: 0 auto;
+  padding-top: 18px;
+}
+
+.hook-card {
+  position: relative;
+  overflow: hidden;
+  padding: 18px 22px 17px;
+  border: 1px solid rgba(212, 175, 82, 0.36);
+  border-radius: 14px;
+  background: linear-gradient(145deg, rgba(28, 26, 22, 0.92), rgba(14, 14, 17, 0.96));
+  box-shadow: 0 12px 34px rgba(0, 0, 0, 0.32), inset 0 1px 0 rgba(238, 214, 138, 0.16);
+}
+
+.hook-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 16%;
+  right: 16%;
+  height: 1.5px;
+  background: linear-gradient(90deg, transparent, var(--primary-light), transparent);
+  opacity: 0.85;
+}
+
+.section-divider {
+  max-width: 644px;
+  margin: 14px auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+}
+
+.divider-line {
+  flex: 1;
+  max-width: 150px;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(212, 175, 82, 0.48));
+}
+
+.divider-line-right {
+  background: linear-gradient(90deg, rgba(212, 175, 82, 0.48), transparent);
+}
+
+.divider-diamond {
+  width: 6px;
+  height: 6px;
+  transform: rotate(45deg);
+  background: var(--primary-light);
+  box-shadow: 0 0 10px rgba(238, 214, 138, 0.65);
+  flex-shrink: 0;
 }
 
 .intro h1 {
@@ -220,7 +272,7 @@ body {
 /* ==================== FORM SECTION ==================== */
 .form-section {
   max-width: 644px;
-  margin: 14px auto 0;
+  margin: 0 auto;
   scroll-margin-top: 12px;
 }
 
@@ -934,7 +986,21 @@ body {
   }
 
   .intro {
-    padding-top: 14px;
+    padding-top: 12px;
+  }
+
+  .hook-card {
+    padding: 13px 14px 12px;
+    border-radius: 12px;
+  }
+
+  .section-divider {
+    margin: 10px auto;
+    gap: 10px;
+  }
+
+  .divider-line {
+    max-width: 100px;
   }
 
   .intro h1 {
@@ -986,7 +1052,7 @@ body {
   }
 
   .form-section {
-    margin-top: 12px;
+    margin-top: 0;
   }
 
   .eyebrow {
