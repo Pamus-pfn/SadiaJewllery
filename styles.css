@@ -520,6 +520,67 @@ body {
   min-width: 0;
 }
 
+/* Scannable Step 3 Terms Card */
+.terms-card {
+  margin-bottom: 16px;
+  padding: 15px 16px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--accent);
+}
+
+.terms-badge {
+  display: inline-block;
+  margin-bottom: 10px;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.4px;
+  color: var(--primary-light);
+}
+
+.terms-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.terms-list li {
+  position: relative;
+  padding-left: 16px;
+  font-size: 13px;
+  line-height: 1.42;
+  color: var(--foreground);
+}
+
+.terms-list li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 7px;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--primary);
+}
+
+.terms-list strong {
+  color: var(--primary-light);
+  font-weight: 600;
+}
+
+.step-question.terms-question {
+  margin: 0 0 14px;
+}
+
+.back-row {
+  margin-top: 14px;
+  display: flex;
+  justify-content: flex-start;
+}
+
 /* Step Action Row (Back + Continue/Submit) */
 .step-actions {
   display: flex;
@@ -873,56 +934,56 @@ body {
   }
 
   .emblem {
-    height: 66px;
-    gap: 16px;
+    height: 48px;
+    gap: 14px;
   }
 
   .emblem-crown {
-    width: 28px;
-    height: 28px;
+    width: 24px;
+    height: 24px;
   }
 
   .emblem-line {
-    width: 40px;
+    width: 34px;
   }
 
   .hero-eyebrow {
     font-size: 7px;
-    letter-spacing: 1.6px;
-    gap: 7px;
+    letter-spacing: 1.5px;
+    gap: 6px;
   }
 
   .intro h1 {
-    font-size: clamp(32px, 9vw, 38px);
-    line-height: 1.13;
-    letter-spacing: -1px;
-    margin: 16px 0 14px;
+    font-size: clamp(29px, 8.2vw, 35px);
+    line-height: 1.1;
+    letter-spacing: -0.9px;
+    margin: 10px 0 9px;
   }
 
   .offer-question {
     font-size: 12px;
-    margin-bottom: 5px;
+    margin-bottom: 4px;
   }
 
   .offer-details {
-    font-size: 12px;
-    line-height: 1.68;
+    font-size: 11.5px;
+    line-height: 1.58;
   }
 
   .phone-pill {
-    margin-top: 14px;
-    padding: 11px 16px;
+    margin-top: 12px;
+    padding: 10px 15px;
     font-size: 11px;
   }
 
   .visual-grid {
-    gap: 10px;
-    margin-top: 20px;
+    gap: 8px;
+    margin-top: 13px;
   }
 
   .visual-card {
     border-radius: 9px;
-    aspect-ratio: 0.97;
+    aspect-ratio: 1.28;
   }
 
   .visual-caption {
@@ -1002,6 +1063,24 @@ body {
     padding: 13px 13px;
     font-size: 12px;
     gap: 10px;
+  }
+
+  .terms-card {
+    padding: 12px 13px;
+    margin-bottom: 12px;
+  }
+
+  .terms-list {
+    gap: 5px;
+  }
+
+  .terms-list li {
+    font-size: 12px;
+    padding-left: 14px;
+  }
+
+  .back-row {
+    margin-top: 12px;
   }
 
   .step-actions {
